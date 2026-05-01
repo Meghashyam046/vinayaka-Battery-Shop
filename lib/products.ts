@@ -10,14 +10,21 @@ export interface Product {
 
 export const WHATSAPP_NUMBER = "917993148967"
 export const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}`
-export const SECONDARY_NUMBER = "9032532392"
+export const SECONDARY_NUMBER = "90XXXXXXXX"
 export const BUSINESS_NAME = "Sri Vinayaka Enterprises"
 
 export function getWhatsAppOrderLink(productName: string) {
   const message = encodeURIComponent(
-    `New Order - ${BUSINESS_NAME}\nProduct: ${productName}\nQuantity: 1\nCustomer Name: \nLocation: `
+    "New Order - " +
+      BUSINESS_NAME +
+      "\nProduct: " +
+      productName +
+      "\nQuantity: 1" +
+      "\nCustomer Name: " +
+      "\nLocation: "
   )
-  return `${WHATSAPP_LINK}?text=${message}`
+
+  return WHATSAPP_LINK + "?text=" + message
 }
 
 export const categories = [
